@@ -124,6 +124,7 @@ library
     Hdlbits.Circuits.CombinationalLogic.BasicGates.CombineCircuits
     Hdlbits.Circuits.CombinationalLogic.BasicGates.RingOrVibrate
     Hdlbits.Circuits.CombinationalLogic.BasicGates.Thermostat
+    Hdlbits.Circuits.CombinationalLogic.BasicGates.PopCount3
   default-language: Haskell2010
 
 -- Builds the executable 'clash', with hdlbits-hs project in scope
